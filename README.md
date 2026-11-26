@@ -86,8 +86,7 @@ SmartGov-AI
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SmartGov-AI.git
-
+git clone https://github.com/trishahingu/SmartGov-AI.git
 cd SmartGov-AI
 ```
 
